@@ -1,0 +1,36 @@
+{
+  "data": "synthetic",
+  "train_rows": 1125,
+  "test_rows": 375,
+  "accuracy": 0.664,
+  "macro_f1": 0.6134304406997105,
+  "labels": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "confusion_matrix": [
+    [
+      26,
+      44,
+      0
+    ],
+    [
+      20,
+      158,
+      20
+    ],
+    [
+      0,
+      42,
+      65
+    ]
+  ],
+  "feature_importance": {
+    "occupants": 0.21454871170551035,
+    "temperature_c": 0.29399589113156416,
+    "appliance_count": 0.25720818064868,
+    "hours_at_home": 0.20239640780005025,
+    "weekend": 0.031850808714195385
+  }
+}
