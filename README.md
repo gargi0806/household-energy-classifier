@@ -4,6 +4,13 @@ A reproducible Random Forest example for classifying household electricity use i
 
 This is a new portfolio reimplementation inspired by a previous academic project, not the original notebook or data. All readings are generated synthetically with a fixed seed. Reported metrics describe the synthetic held-out test set only and must not be interpreted as real-world forecasting accuracy.
 
+## Project files
+
+- [Model training](train.py) and [automated tests](test_train.py)
+- [Synthetic sample dataset](data/sample_households.csv) and [data dictionary](docs/data-dictionary.md)
+- [Evaluation summary and confusion matrix](results/evaluation-summary.md)
+- [Raw metrics](results/metrics.json) and [classification report](results/classification-report.csv)
+
 ## Workflow
 
 - Generate synthetic occupancy, temperature, appliance count, hours at home and weekend readings.
@@ -17,4 +24,8 @@ python train.py
 python -m unittest
 ```
 
-Actual reproducible program output is included in [metrics.json](results/metrics.json) and [classification-report.csv](results/classification-report.csv). A real validated dataset, temporal split and calibration would be needed before using this as an energy-management model.
+## Held-out synthetic test results
+
+**Accuracy: 66.4% | Macro F1: 0.613 | Test observations: 375**
+
+The [GitHub Actions classifier checks](https://github.com/gargi0806/household-energy-classifier/actions/runs/51146264462) passed. Actual reproducible program output is included in [metrics.json](results/metrics.json) and [classification-report.csv](results/classification-report.csv). A real validated dataset, temporal split and calibration would be needed before using this as an energy-management model.
