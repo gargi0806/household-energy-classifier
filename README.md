@@ -28,4 +28,14 @@ python -m unittest
 
 **Accuracy: 66.4% | Macro F1: 0.613 | Test observations: 375**
 
+### Confusion matrix
+
+![Held-out confusion matrix for 375 synthetic observations: 26 low, 158 medium and 65 high cases correctly predicted](docs/visuals/confusion-matrix.svg)
+
+### Random Forest feature importance
+
+![Temperature contributes 29.4 percent relative importance, appliances 25.7, occupants 21.5, hours at home 20.2, weekend 3.2](docs/visuals/feature-importance.svg)
+
+Both charts are generated from the committed [metrics.json](results/metrics.json). Feature importance is descriptive, not proof of causation or real-world energy accuracy.
+
 The [GitHub Actions classifier checks](https://github.com/gargi0806/household-energy-classifier/actions/runs/51146264462) passed. Actual reproducible program output is included in [metrics.json](results/metrics.json) and [classification-report.csv](results/classification-report.csv). A real validated dataset, temporal split and calibration would be needed before using this as an energy-management model.
